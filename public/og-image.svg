@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050509" />
+      <stop offset="55%" stop-color="#0D1020" />
+      <stop offset="100%" stop-color="#070914" />
+    </linearGradient>
+    <radialGradient id="purpleOrb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 150) rotate(35) scale(460 320)">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanOrb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 510) rotate(-25) scale(480 310)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" />
+      <stop offset="50%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#purpleOrb)" />
+  <rect width="1200" height="630" fill="url(#cyanOrb)" />
+  <rect x="64" y="64" width="1072" height="502" rx="32" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.10)" />
+  <text x="120" y="168" fill="url(#accent)" font-family="Poppins, Inter, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="8">HARIKIRAN</text>
+  <text x="120" y="278" fill="#FFFFFF" font-family="Space Grotesk, Poppins, Arial, sans-serif" font-size="68" font-weight="700">Maddela Harikiran</text>
+  <text x="120" y="346" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500">Social Media Manager | Content Creator | Community Specialist</text>
+  <text x="120" y="424" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="24">Turning Creative Ideas Into Engaging Digital Experiences.</text>
+  <rect x="120" y="476" width="248" height="44" rx="22" fill="rgba(168,85,247,0.14)" stroke="rgba(168,85,247,0.45)" />
+  <text x="244" y="505" text-anchor="middle" fill="#E9D5FF" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600">0 → 2,500 IG Followers</text>
+  <rect x="388" y="476" width="212" height="44" rx="22" fill="rgba(34,211,238,0.12)" stroke="rgba(34,211,238,0.4)" />
+  <text x="494" y="505" text-anchor="middle" fill="#CFFAFE" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600">10K+ Reel Views</text>
+  <text x="1080" y="505" text-anchor="end" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="16">Social Sharing Preview Placeholder</text>
+</svg>
