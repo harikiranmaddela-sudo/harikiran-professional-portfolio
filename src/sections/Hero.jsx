@@ -141,7 +141,7 @@ export function Hero() {
               className="absolute -inset-3 rounded-[2.4rem] bg-brand-gradient opacity-20 blur-2xl"
             />
 
-            <PortraitFrame variant="hero" className="relative aspect-[4/5] w-full" />
+            <PortraitFrame variant="hero" className="relative aspect-square w-full" />
 
             {/* Floating social media-inspired cards (verified info only) */}
             <div className="glass-card absolute -left-3 top-8 hidden items-center gap-2.5 rounded-2xl px-3.5 py-2.5 shadow-glass animate-float-slow sm:flex lg:-left-7">

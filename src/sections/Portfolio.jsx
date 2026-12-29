@@ -50,7 +50,7 @@ export function Portfolio() {
           eyebrow="Creative Portfolio"
           title="My Work &"
           highlight="Showcase Gallery."
-          description="Structured to feature Instagram Reels, Posts, Carousels, YouTube Shorts, Campaigns and Creative Concepts. Currently populated with clearly labelled upload placeholders."
+          description="Real published Instagram Reels alongside clearly labelled upload slots for upcoming Posts, Carousels, YouTube Shorts, Campaigns and Creative Concepts."
           align="center"
         />
 
@@ -60,17 +60,13 @@ export function Portfolio() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.45 }}
-          className="mx-auto mt-8 flex max-w-3xl items-start gap-3 rounded-2xl border border-amber-400/25 bg-amber-500/[0.06] px-4 py-3.5 text-xs leading-relaxed text-amber-100/90 sm:items-center sm:text-sm"
+          className="mx-auto mt-8 flex max-w-3xl items-start gap-3 rounded-2xl border border-violet-400/25 bg-violet-500/[0.07] px-4 py-3.5 text-xs leading-relaxed text-slate-200 sm:items-center sm:text-sm"
         >
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-amber-300 sm:mt-0" />
+          <Info className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300 sm:mt-0" />
           <p>
-            <strong>Placeholder Showcase:</strong> No sample visuals are presented as real client
-            campaigns. Each slot is ready for your actual thumbnails, MP4 previews, YouTube embeds
-            or live social links via{' '}
-            <code className="rounded bg-black/35 px-1.5 py-0.5 text-amber-200">
-              src/data/portfolioData.js
-            </code>
-            .
+            <strong>11 Live Instagram Reels Added:</strong> Click any reel card to watch the
+            embedded preview or open it directly on Instagram. Remaining categories stay clearly
+            marked as placeholder slots ready for future uploads.
           </p>
         </motion.div>
 
@@ -128,15 +124,33 @@ export function Portfolio() {
                 >
                   {/* Thumbnail / Placeholder Artwork */}
                   <div
-                    className={`relative aspect-[16/11] w-full overflow-hidden border-b border-white/[0.07] bg-gradient-to-br ${item.accent}`}
+                    className={`relative aspect-[4/5] w-full overflow-hidden border-b border-white/[0.07] bg-gradient-to-br ${item.accent}`}
                   >
                     {item.thumbnail ? (
-                      <img
-                        src={item.thumbnail}
-                        alt={item.title}
-                        loading="lazy"
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
+                      <>
+                        <img
+                          src={item.thumbnail}
+                          alt={item.title}
+                          loading="lazy"
+                          className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                        />
+                        <div
+                          aria-hidden="true"
+                          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-black/30"
+                        />
+                        {item.instagramEmbedUrl && (
+                          <button
+                            type="button"
+                            onClick={() => setActiveItem(item)}
+                            aria-label={`Preview ${item.title}`}
+                            className="absolute inset-0 flex items-center justify-center focus-visible:outline-none"
+                          >
+                            <span className="flex h-14 w-14 items-center justify-center rounded-full border border-white/30 bg-black/50 text-white backdrop-blur-md transition-all duration-300 group-hover:scale-110 group-hover:border-violet-300/70 group-hover:bg-violet-600/60">
+                              <Play className="ml-0.5 h-6 w-6 fill-current" />
+                            </span>
+                          </button>
+                        )}
+                      </>
                     ) : (
                       <div className="relative flex h-full w-full flex-col items-center justify-center p-5 text-center">
                         {/* Subtle decorative frame mimicking target format */}
@@ -163,8 +177,8 @@ export function Portfolio() {
                           Placeholder
                         </span>
                       ) : (
-                        <span className="rounded-full border border-emerald-400/35 bg-black/55 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-emerald-200 backdrop-blur-md">
-                          Featured
+                        <span className="rounded-full border border-emerald-400/35 bg-black/60 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-emerald-200 backdrop-blur-md">
+                          {item.handle || 'Live Reel'}
                         </span>
                       )}
                       <span className="rounded-full border border-white/15 bg-black/50 px-2.5 py-1 text-[10px] font-medium text-slate-200 backdrop-blur-md">
@@ -194,8 +208,17 @@ export function Portfolio() {
                       onClick={() => setActiveItem(item)}
                       className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/12 bg-white/[0.04] px-4 py-2.5 text-xs font-semibold text-white transition-all duration-200 hover:border-violet-400/50 hover:bg-gradient-to-r hover:from-violet-600/35 hover:to-cyan-500/25"
                     >
-                      <Eye className="h-4 w-4 text-cyan-300" />
-                      View Project
+                      {item.instagramEmbedUrl ? (
+                        <>
+                          <Play className="h-4 w-4 text-cyan-300" />
+                          Watch Reel
+                        </>
+                      ) : (
+                        <>
+                          <Eye className="h-4 w-4 text-cyan-300" />
+                          View Project
+                        </>
+                      )}
                     </button>
                   </div>
                 </motion.article>

@@ -31,7 +31,7 @@ export function About() {
             className="mx-auto w-full max-w-[380px] lg:col-span-5 lg:max-w-none"
           >
             <div className="relative">
-              <PortraitFrame variant="about" className="aspect-[4/4.6] w-full" />
+              <PortraitFrame variant="about" className="aspect-square w-full" />
 
               <div className="mt-4 grid grid-cols-2 gap-3">
                 <div className="glass-card rounded-2xl p-4">

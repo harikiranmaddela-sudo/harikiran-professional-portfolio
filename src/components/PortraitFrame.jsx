@@ -15,26 +15,36 @@ export function PortraitFrame({ variant = 'hero', className = '' }) {
 
   return (
     <div
-      className={`relative overflow-hidden rounded-[2rem] border border-white/12 bg-gradient-to-b from-[#131628] via-[#0C0E19] to-[#080912] shadow-glass ${className}`}
+      className={`relative overflow-hidden rounded-[2rem] border border-white/12 shadow-glass ${
+        showPhoto
+          ? 'bg-black ring-1 ring-amber-400/20'
+          : 'bg-gradient-to-b from-[#131628] via-[#0C0E19] to-[#080912]'
+      } ${className}`}
     >
       {/* Subtle interior glow */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-16 left-1/2 h-56 w-56 -translate-x-1/2 rounded-full bg-violet-500/25 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-16 right-0 h-52 w-52 rounded-full bg-cyan-500/20 blur-3xl"
-      />
+      {!showPhoto && (
+        <>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -top-16 left-1/2 h-56 w-56 -translate-x-1/2 rounded-full bg-violet-500/25 blur-3xl"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -bottom-16 right-0 h-52 w-52 rounded-full bg-cyan-500/20 blur-3xl"
+          />
+        </>
+      )}
 
       {showPhoto ? (
-        <img
-          src={profile.photo}
-          alt={`${profile.fullName} — ${profile.shortRole}`}
-          onError={() => setImgError(true)}
-          className="h-full w-full object-cover object-top"
-          loading={isHero ? 'eager' : 'lazy'}
-        />
+        <div className="flex h-full w-full items-center justify-center bg-black p-2 sm:p-3">
+          <img
+            src={profile.photo}
+            alt={`${profile.fullName} — ${profile.shortRole}`}
+            onError={() => setImgError(true)}
+            className="h-full w-full rounded-full object-contain"
+            loading={isHero ? 'eager' : 'lazy'}
+          />
+        </div>
       ) : (
         <div className="relative flex h-full w-full flex-col items-center justify-center px-6 py-12 text-center">
           {/* Fine framing rings */}

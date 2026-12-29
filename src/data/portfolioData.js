@@ -34,7 +34,7 @@ export const profile = {
    * Set to "/images/profile.jpg" once you place your photo in public/images/profile.jpg.
    * While empty (or if the image fails to load), a premium portrait placeholder is displayed.
    */
-  photo: '',
+  photo: '/images/profile.jpg',
   aboutParagraphs: [
     'I am a Social Media Manager with 3+ years of experience in planning, creating and publishing engaging content for brand social media channels.',
     'I have experience in developing social media strategies, managing digital brand identities, creating short-form videos, planning content calendars and building online communities.',
@@ -60,7 +60,7 @@ export const profile = {
 export const socials = {
   // Replace empty strings with your real profile URLs when ready.
   linkedin: '',
-  instagram: '',
+  instagram: 'https://www.instagram.com/maddela.harikiran/',
   youtube: '',
 };
 
@@ -262,37 +262,239 @@ export const portfolioCategories = [
 ];
 
 /**
- * PORTFOLIO ITEMS (PLACEHOLDER SLOTS)
+ * PORTFOLIO ITEMS
  *
- * IMPORTANT: None of the entries below represent fabricated client campaigns.
- * Each card is a clearly labelled upload slot ready for Harikiran's real work.
+ * Includes Maddela Harikiran's real published Instagram Reels plus clearly
+ * labelled upload placeholder slots for remaining categories.
  *
  * Supported media fields per item:
- * - thumbnail: "/images/portfolio/your-cover.jpg" (optional image cover)
+ * - thumbnail: "/images/portfolio/your-cover.jpg" (local cover image)
  * - videoUrl: "/videos/your-reel.mp4" or hosted MP4 link (renders HTML5 video player)
  * - youtubeId: "dQw4w9WgXcQ" (11-char YouTube video/Short ID — renders nocookie embed)
+ * - instagramEmbedUrl: "https://www.instagram.com/reel/<CODE>/embed/captioned/"
  * - externalUrl: "https://www.instagram.com/reel/..." (opens live post externally)
  * - isPlaceholder: set to `false` once populated with real work
  */
 export const portfolioItems = [
   {
-    id: 'slot-reels',
-    title: 'Short-Form Reel Showcase',
+    id: 'reel-DetxCTETBBy',
+    title: 'Exploring Ulavapadu & Nearby Villages',
     category: 'Instagram Reels',
+    handle: '@maddela.harikiran',
     aspect: '9:16',
     shortDescription:
-      'Placeholder slot ready for an actual Instagram Reel edit, trending audio adaptation or brand storytelling clip.',
+      'Creator intro reel inviting viewers to explore Ulavapadu and surrounding villages — events, food and hidden spots.',
     fullDescription:
-      'Upload your vertical reel cover, hosted MP4 preview or live Instagram link in src/data/portfolioData.js. No sample media is claimed as completed client work.',
-    slotHint: 'Add Reel thumbnail, MP4 video preview or Instagram Reel URL',
-    deliverables: ['Vertical 9:16 Preview', 'Caption & Hook Notes', 'Live Instagram Link'],
-    accent: 'from-fuchsia-500/25 via-purple-500/15 to-blue-500/10',
+      'Published on @maddela.harikiran: "Follow me to explore Ulavapadu and the villages around it. Events, food, hidden spots, all coming in my next videos."',
+    deliverables: ['9:16 Instagram Reel', 'Personal Creator Series', 'Live Instagram Link'],
+    accent: 'from-amber-500/25 via-purple-500/15 to-cyan-500/10',
     tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
-    thumbnail: '',
+    thumbnail: '/images/portfolio/DetxCTETBBy.jpg',
     videoUrl: '',
     youtubeId: '',
-    externalUrl: '',
-    isPlaceholder: true,
+    instagramEmbedUrl: 'https://www.instagram.com/reel/DetxCTETBBy/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/DetxCTETBBy/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-DOOKOKCEgcO',
+    title: 'Discover Trigovex Technologies Pvt Ltd',
+    category: 'Instagram Reels',
+    handle: '@trigovex',
+    aspect: '9:16',
+    shortDescription:
+      'Brand overview reel introducing web development, app development, AI solutions and software services at Trigovex.',
+    fullDescription:
+      'Published on @trigovex: "Discover Trigovex Technologies Pvt Ltd – your trusted partner for web development, app development, AI solutions, software & more."',
+    deliverables: ['Brand Introduction Reel', '9:16 Vertical Format', 'Live Instagram Link'],
+    accent: 'from-violet-500/25 via-indigo-500/15 to-cyan-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/DOOKOKCEgcO.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/DOOKOKCEgcO/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/DOOKOKCEgcO/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-DO2xLYwEQgH',
+    title: 'Website Offer — Just ₹6,500',
+    category: 'Instagram Reels',
+    handle: '@trigovex',
+    aspect: '9:16',
+    shortDescription:
+      'Promotional short-form reel showcasing affordable, ready-to-launch business website packages.',
+    fullDescription:
+      'Published on @trigovex: "Get Your Own Website for Just ₹6,500! Book now via WhatsApp — Professional, affordable & ready to launch."',
+    deliverables: ['Promotional Reel', 'Hook & Offer CTA', 'Live Instagram Link'],
+    accent: 'from-fuchsia-500/25 via-purple-500/15 to-blue-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/DO2xLYwEQgH.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/DO2xLYwEQgH/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/DO2xLYwEQgH/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-DcsTFWURGpa',
+    title: 'Every Business Needs This!',
+    category: 'Instagram Reels',
+    handle: '@trigovex',
+    aspect: '9:16',
+    shortDescription:
+      'Hook-driven short-form reel crafted for Hyderabad business audiences around website development.',
+    fullDescription:
+      'Published on @trigovex: "EVERY BUSINESS NEEDS THIS! #websitedevelopment #hyderabad #viral #instagram #trend."',
+    deliverables: ['Hook-Led Reel', 'Trend Hashtag Strategy', 'Live Instagram Link'],
+    accent: 'from-blue-500/25 via-purple-500/15 to-fuchsia-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/DcsTFWURGpa.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/DcsTFWURGpa/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/DcsTFWURGpa/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-DcyYIG2Sabc',
+    title: 'Comment “HI” — Website Inquiry Reel',
+    category: 'Instagram Reels',
+    handle: '@trigovex',
+    aspect: '9:16',
+    shortDescription:
+      'Engagement-driven CTA reel inviting viewers to comment “HI” or reach out directly for website services.',
+    fullDescription:
+      'Published on @trigovex: "Comment ‘HI’ or call us — visit www.trigovex.com #instagram #trend #viral #websitedevelopment."',
+    deliverables: ['Comment-CTA Reel', 'Lead Generation Copy', 'Live Instagram Link'],
+    accent: 'from-cyan-500/25 via-indigo-500/15 to-purple-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/DcyYIG2Sabc.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/DcyYIG2Sabc/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/DcyYIG2Sabc/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-Dc7q7rSxRGZ',
+    title: 'Professional E-Commerce Website Promo',
+    category: 'Instagram Reels',
+    handle: '@trigovex',
+    aspect: '9:16',
+    shortDescription:
+      'Professional E-Commerce Website at an Affordable Price 🔥💰 #EcommerceWebsite #SmallBusiness #OnlineStore #WebDevelopment #hyderabad',
+    fullDescription:
+      'Published on @trigovex: "Professional E-Commerce Website at an Affordable Price 🔥💰 #EcommerceWebsite #SmallBusiness #OnlineStore #WebDevelopment #hyderabad."',
+    deliverables: ['E-Commerce Promo Reel', 'Hashtag & Audience Targeting', 'Live Instagram Link'],
+    accent: 'from-purple-500/25 via-fuchsia-500/15 to-blue-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/Dc7q7rSxRGZ.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/Dc7q7rSxRGZ/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/Dc7q7rSxRGZ/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-DdAy00_SLwf',
+    title: '3 Businesses కి FREE Website!',
+    category: 'Instagram Reels',
+    handle: '@trigovex',
+    aspect: '9:16',
+    shortDescription:
+      'Regional Telugu-English giveaway reel designed to spark conversation and community participation.',
+    fullDescription:
+      'Published on @trigovex: "3 Businesses కి FREE Website! #viral #instagram #free #webdevelopment #hyderabad."',
+    deliverables: ['Regional Giveaway Reel', 'Telugu-English Hook', 'Live Instagram Link'],
+    accent: 'from-rose-500/25 via-purple-500/15 to-indigo-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/DdAy00_SLwf.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/DdAy00_SLwf/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/DdAy00_SLwf/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-DdeFBXbJiXF',
+    title: 'Comment “Website” — Giveaway Follow-Up',
+    category: 'Instagram Reels',
+    handle: '@trigovex',
+    aspect: '9:16',
+    shortDescription:
+      'Interactive follow-up reel prompting viewers to comment “Website” to connect with the offer.',
+    fullDescription:
+      'Published on @trigovex: "Comment \\"Website\\". Winners Websites. #instagram #trend #reels #ithub."',
+    deliverables: ['Series Follow-Up Reel', 'Comment Prompt CTA', 'Live Instagram Link'],
+    accent: 'from-indigo-500/25 via-violet-500/15 to-cyan-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/DdeFBXbJiXF.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/DdeFBXbJiXF/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/DdeFBXbJiXF/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-Dd3v68kzJ2M',
+    title: 'Comment “Business” — Small Business Reel',
+    category: 'Instagram Reels',
+    handle: '@trigovex',
+    aspect: '9:16',
+    shortDescription:
+      'Lead-generation reel speaking directly to small business owners seeking online presence in Hyderabad.',
+    fullDescription:
+      'Published on @trigovex: "Comment \\"Business\\". For More Details #instagram #hyderabad #viral #website #smallbusiness."',
+    deliverables: ['Small Business Reel', 'Engagement CTA', 'Live Instagram Link'],
+    accent: 'from-violet-500/25 via-blue-500/15 to-cyan-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/Dd3v68kzJ2M.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/Dd3v68kzJ2M/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/Dd3v68kzJ2M/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-Dd1U1CITL3u',
+    title: 'DM Us “WEBSITE” — Low-Budget Offer',
+    category: 'Instagram Reels',
+    handle: '@trigovex',
+    aspect: '9:16',
+    shortDescription:
+      'DM-conversion reel guiding local founders and startups to message for affordable website options.',
+    fullDescription:
+      'Published on @trigovex: "DM us “WEBSITE” to get started! #instagram #hyderabad #thub #businesswebsite #lowbudgetwebsite."',
+    deliverables: ['DM Funnel Reel', 'Startup Audience Focus', 'Live Instagram Link'],
+    accent: 'from-blue-500/25 via-cyan-500/15 to-violet-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/Dd1U1CITL3u.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/Dd1U1CITL3u/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/Dd1U1CITL3u/',
+    isPlaceholder: false,
+  },
+  {
+    id: 'reel-DY4yUvvxTG_',
+    title: 'Ulavapadu Sweet Mangoes — Product Reel',
+    category: 'Instagram Reels',
+    handle: '@ulavapadu_sweet_mangoes',
+    aspect: '9:16',
+    shortDescription:
+      'Regional product showcase reel — “Just Bite Your Tanginess 🥭” celebrating Ulavapadu mangoes.',
+    fullDescription:
+      'Published on @ulavapadu_sweet_mangoes: "Just Bite Your Tanginess 🥭 #ulavapadumangoes #andhrapradesh #hyderabad #karnataka #trending."',
+    deliverables: ['Product Showcase Reel', 'Regional Food Content', 'Live Instagram Link'],
+    accent: 'from-amber-500/25 via-orange-500/15 to-fuchsia-500/10',
+    tagColor: 'text-fuchsia-300 border-fuchsia-400/30 bg-fuchsia-500/10',
+    thumbnail: '/images/portfolio/DY4yUvvxTG_.jpg',
+    videoUrl: '',
+    youtubeId: '',
+    instagramEmbedUrl: 'https://www.instagram.com/reel/DY4yUvvxTG_/embed/captioned/',
+    externalUrl: 'https://www.instagram.com/reel/DY4yUvvxTG_/',
+    isPlaceholder: false,
   },
   {
     id: 'slot-posts',

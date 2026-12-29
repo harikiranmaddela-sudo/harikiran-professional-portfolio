@@ -18,6 +18,7 @@ export function PortfolioModal({ item, onClose }) {
   }, [item, onClose]);
 
   const hasYouTube = Boolean(item?.youtubeId);
+  const hasInstagramEmbed = Boolean(item?.instagramEmbedUrl);
   const hasVideo = Boolean(item?.videoUrl);
   const hasImage = Boolean(item?.thumbnail);
   const hasExternalUrl = Boolean(item?.externalUrl);
@@ -53,6 +54,11 @@ export function PortfolioModal({ item, onClose }) {
                   >
                     {item.category}
                   </span>
+                  {item.handle && (
+                    <span className="inline-flex items-center rounded-full border border-white/15 bg-white/[0.05] px-3 py-1 text-[11px] font-medium text-slate-200">
+                      {item.handle}
+                    </span>
+                  )}
                   {item.isPlaceholder && (
                     <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-400/35 bg-amber-500/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-amber-200">
                       <Info className="h-3 w-3" />
@@ -92,6 +98,20 @@ export function PortfolioModal({ item, onClose }) {
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                       allowFullScreen
                     />
+                  </div>
+                ) : hasInstagramEmbed ? (
+                  <div className="flex flex-col items-center justify-center bg-[#06070D] p-3 sm:p-4">
+                    <iframe
+                      title={item.title}
+                      src={item.instagramEmbedUrl}
+                      className="h-[540px] w-full max-w-[420px] rounded-xl border border-white/10 bg-white"
+                      allowTransparency
+                      allow="encrypted-media"
+                      loading="lazy"
+                    />
+                    <p className="mt-2.5 text-center text-[11px] text-slate-400">
+                      If the embedded preview is blocked by your browser, use &ldquo;Open on Instagram&rdquo; below.
+                    </p>
                   </div>
                 ) : hasVideo ? (
                   <video
@@ -183,7 +203,7 @@ export function PortfolioModal({ item, onClose }) {
                     rel="noopener noreferrer"
                     className="btn-primary !px-6 !py-2.5"
                   >
-                    Open Live Post
+                    {hasInstagramEmbed ? 'Open on Instagram' : 'Open Live Post'}
                     <ExternalLink className="h-4 w-4" />
                   </a>
                 ) : (
