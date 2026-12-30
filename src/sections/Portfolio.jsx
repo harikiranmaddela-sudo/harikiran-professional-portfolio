@@ -7,7 +7,6 @@ import {
   Image as ImageIcon,
   Megaphone,
   Lightbulb,
-  Info,
 } from 'lucide-react';
 import { portfolioCategories, portfolioItems } from '../data/portfolioData';
 import { SectionHeading } from '../components/SectionHeading';
@@ -36,7 +35,9 @@ export function Portfolio() {
   const filteredItems =
     selectedCategory === 'All'
       ? portfolioItems
-      : portfolioItems.filter((item) => item.category === selectedCategory);
+      : portfolioItems.filter(
+          (item) => item.handle === selectedCategory || item.category === selectedCategory
+        );
 
   return (
     <section id="portfolio" className="section-spacing relative overflow-hidden">
@@ -49,32 +50,16 @@ export function Portfolio() {
         <SectionHeading
           eyebrow="Creative Portfolio"
           title="My Work &"
-          highlight="Showcase Gallery."
-          description="Real published Instagram Reels alongside clearly labelled upload slots for upcoming Posts, Carousels, YouTube Shorts, Campaigns and Creative Concepts."
+          highlight="Published Reels."
+          description="Explore real published Instagram Reels across brand, creator and product accounts. Click any reel to preview or open it on Instagram."
           align="center"
         />
-
-        {/* Transparency Notice */}
-        <motion.div
-          initial={{ opacity: 0, y: 14 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.45 }}
-          className="mx-auto mt-8 flex max-w-3xl items-start gap-3 rounded-2xl border border-violet-400/25 bg-violet-500/[0.07] px-4 py-3.5 text-xs leading-relaxed text-slate-200 sm:items-center sm:text-sm"
-        >
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300 sm:mt-0" />
-          <p>
-            <strong>11 Live Instagram Reels Added:</strong> Click any reel card to watch the
-            embedded preview or open it directly on Instagram. Remaining categories stay clearly
-            marked as placeholder slots ready for future uploads.
-          </p>
-        </motion.div>
 
         {/* Filter Bar */}
         <div
           role="tablist"
-          aria-label="Filter portfolio by category"
-          className="mt-9 flex flex-wrap justify-center gap-2"
+          aria-label="Filter portfolio by account"
+          className="mt-10 flex flex-wrap justify-center gap-2"
         >
           {portfolioCategories.map((category) => {
             const isActive = selectedCategory === category;

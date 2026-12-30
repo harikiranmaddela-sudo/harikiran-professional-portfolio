@@ -253,12 +253,9 @@ export const skillCategories = [
 
 export const portfolioCategories = [
   'All',
-  'Instagram Reels',
-  'Instagram Posts',
-  'Carousel Designs',
-  'YouTube Shorts',
-  'Social Media Campaigns',
-  'Creative Content Concepts',
+  '@trigovex',
+  '@maddela.harikiran',
+  '@ulavapadu_sweet_mangoes',
 ];
 
 /**
@@ -495,101 +492,6 @@ export const portfolioItems = [
     instagramEmbedUrl: 'https://www.instagram.com/reel/DY4yUvvxTG_/embed/captioned/',
     externalUrl: 'https://www.instagram.com/reel/DY4yUvvxTG_/',
     isPlaceholder: false,
-  },
-  {
-    id: 'slot-posts',
-    title: 'Static Post Design Slot',
-    category: 'Instagram Posts',
-    aspect: '4:5',
-    shortDescription:
-      'Placeholder slot prepared for a branded Instagram graphic, announcement post or visual storytelling frame.',
-    fullDescription:
-      'Replace this slot with high-resolution static post creative exported from Canva or your design workflow along with copywriting context.',
-    slotHint: 'Add 4:5 post image preview and optional caption breakdown',
-    deliverables: ['4:5 Graphic Preview', 'Brand Voice Copy', 'Post Link'],
-    accent: 'from-violet-500/25 via-indigo-500/15 to-cyan-500/10',
-    tagColor: 'text-violet-300 border-violet-400/30 bg-violet-500/10',
-    thumbnail: '',
-    videoUrl: '',
-    youtubeId: '',
-    externalUrl: '',
-    isPlaceholder: true,
-  },
-  {
-    id: 'slot-carousels',
-    title: 'Educational Carousel Slot',
-    category: 'Carousel Designs',
-    aspect: '4:5',
-    shortDescription:
-      'Placeholder slot ready to feature multi-slide educational, informative or narrative carousel decks.',
-    fullDescription:
-      'Showcase your cover slide, visual hierarchy, narrative flow and save-worthy content structure once your actual carousel graphics are ready.',
-    slotHint: 'Add carousel cover image or linked Instagram/LinkedIn post',
-    deliverables: ['Cover Slide Preview', 'Slide Flow Summary', 'External Link'],
-    accent: 'from-blue-500/25 via-indigo-500/15 to-purple-500/10',
-    tagColor: 'text-blue-300 border-blue-400/30 bg-blue-500/10',
-    thumbnail: '',
-    videoUrl: '',
-    youtubeId: '',
-    externalUrl: '',
-    isPlaceholder: true,
-  },
-  {
-    id: 'slot-shorts',
-    title: 'YouTube Shorts Embed Slot',
-    category: 'YouTube Shorts',
-    aspect: '9:16',
-    shortDescription:
-      'Placeholder slot built to embed a real YouTube Short directly inside the portfolio modal preview.',
-    fullDescription:
-      'Paste the 11-character YouTube video ID into the `youtubeId` field of this item in src/data/portfolioData.js to enable a privacy-enhanced embedded player.',
-    slotHint: 'Supports native YouTube video/Shorts embed via youtubeId',
-    deliverables: ['YouTube Embed Player', 'Title & Scripting Notes', 'Channel Link'],
-    accent: 'from-rose-500/25 via-purple-500/15 to-indigo-500/10',
-    tagColor: 'text-rose-300 border-rose-400/30 bg-rose-500/10',
-    thumbnail: '',
-    videoUrl: '',
-    youtubeId: '',
-    externalUrl: '',
-    isPlaceholder: true,
-  },
-  {
-    id: 'slot-campaigns',
-    title: 'Social Media Campaign Slot',
-    category: 'Social Media Campaigns',
-    aspect: '16:9',
-    shortDescription:
-      'Placeholder slot reserved for documenting a real campaign objective, content rollout and verified observations.',
-    fullDescription:
-      'When you are ready to publish a case study, add real approved visuals, platform breakdown and verified outcomes here without altering the layout.',
-    slotHint: 'Add approved campaign banner, overview and live social links',
-    deliverables: ['Campaign Objective', 'Content Mix', 'Verified Insights'],
-    accent: 'from-cyan-500/25 via-blue-500/15 to-violet-500/10',
-    tagColor: 'text-cyan-300 border-cyan-400/30 bg-cyan-500/10',
-    thumbnail: '',
-    videoUrl: '',
-    youtubeId: '',
-    externalUrl: '',
-    isPlaceholder: true,
-  },
-  {
-    id: 'slot-concepts',
-    title: 'Creative Content Concept Slot',
-    category: 'Creative Content Concepts',
-    aspect: '16:9',
-    shortDescription:
-      'Placeholder slot ready for moodboards, trend-led meme concepts, scripts or bilingual campaign ideas.',
-    fullDescription:
-      'Highlight original creative thinking—from trend discovery and hook scripting in English/Hindi to visual reference boards—once uploaded.',
-    slotHint: 'Add concept preview image, script deck or reference link',
-    deliverables: ['Trend Insight', 'Script / Hook Concept', 'Visual Direction'],
-    accent: 'from-indigo-500/25 via-cyan-500/15 to-purple-500/10',
-    tagColor: 'text-indigo-300 border-indigo-400/30 bg-indigo-500/10',
-    thumbnail: '',
-    videoUrl: '',
-    youtubeId: '',
-    externalUrl: '',
-    isPlaceholder: true,
   },
 ];
 
